@@ -1,0 +1,11 @@
+# Godot 4.x
+.godot/
+*.import
+*.translation
+export_presets.cfg
+
+# Windows
+Thumbs.db
+
+# User data
+user://
